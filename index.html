@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Dra. Camila Silva - Odontologia Especializada. Transforme seu sorriso com excelência e conforto.">
+    <title>Dra. Camila Silva | Odontologia Especializada</title>
+
+    <!-- Google Fonts: Inter e Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488', // main teal
+                            700: '#0f766e',
+                        },
+                        secondary: {
+                            800: '#1e40af', // deep blue
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="font-sans text-gray-700 bg-gray-50 overflow-x-hidden antialiased">
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5511999999999?text=Ol%C3%A1,%20gostaria%20de%20agendar%20uma%20consulta." target="_blank"
+        class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-green-600 transition-transform transform hover:scale-110 animate-bounce duration-1000"
+        aria-label="Contato pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header / Nav -->
+    <header class="fixed w-full top-0 z-40 glass-nav transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2 group">
+                <div
+                    class="w-10 h-10 rounded-full bg-primary-600 text-white flex items-center justify-center text-xl shadow-md group-hover:bg-primary-700 transition">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <div>
+                    <h1 class="font-heading font-bold text-xl text-secondary-900 leading-none tracking-tight">Dra.
+                        Camila Silva</h1>
+                    <span class="text-xs text-primary-600 font-medium tracking-wider uppercase">Odontologia</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#sobre" class="text-gray-600 hover:text-primary-600 font-medium transition">Sobre</a>
+                <a href="#servicos"
+                    class="text-gray-600 hover:text-primary-600 font-medium transition">Especialidades</a>
+                <a href="#diferenciais" class="text-gray-600 hover:text-primary-600 font-medium transition">Por que
+                    escolher?</a>
+                <a href="https://wa.me/5511999999999"
+                    class="bg-primary-600 text-white px-6 py-2.5 rounded-full font-medium hover:bg-primary-700 hover:shadow-lg transition transform hover:-translate-y-0.5">
+                    Agendar Consulta
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-secondary-900 focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-white border-t border-gray-100 shadow-xl absolute w-full left-0">
+            <div class="flex flex-col px-4 pt-2 pb-6 gap-4">
+                <a href="#sobre"
+                    class="mobile-link text-gray-700 font-medium block py-2 border-b border-gray-50">Sobre</a>
+                <a href="#servicos"
+                    class="mobile-link text-gray-700 font-medium block py-2 border-b border-gray-50">Especialidades</a>
+                <a href="#diferenciais"
+                    class="mobile-link text-gray-700 font-medium block py-2 border-b border-gray-50">Diferenciais</a>
+                <a href="https://wa.me/5511999999999"
+                    class="bg-primary-600 text-white text-center py-3 rounded-lg font-medium mt-2">
+                    Agendar Consulta
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 hero-pattern overflow-hidden">
+        <div class="container mx-auto px-4 md:px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-8">
+                <div class="w-full lg:w-1/2 text-center lg:text-left" data-aos="fade-right" data-aos-duration="1000">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white shadow-sm border border-primary-100 text-primary-600 text-sm font-semibold mb-6">
+                        <span class="w-2 h-2 rounded-full bg-primary-500 animate-pulse"></span>
+                        Atendimento humanizado
+                    </div>
+                    <h2
+                        class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-secondary-900 leading-tight mb-6">
+                        Transforme seu <span
+                            class="bg-gradient-to-r from-primary-600 to-teal-400 text-gradient">Sorriso</span> com
+                        Excelência e Conforto.
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Recupere sua autoestima com tratamentos odontológicos modernos, indolores e focados no seu
+                        bem-estar completo.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="https://wa.me/5511999999999"
+                            class="bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-full font-semibold text-lg transition shadow-lg shadow-primary-500/30 flex items-center justify-center gap-2 transform hover:-translate-y-1">
+                            <i class="fab fa-whatsapp text-xl"></i> Falar com a Dra. Camila
+                        </a>
+                        <a href="#servicos"
+                            class="bg-white hover:bg-gray-50 text-secondary-900 border border-gray-200 px-8 py-4 rounded-full font-semibold text-lg transition flex items-center justify-center hover:shadow">
+                            Ver tratamentos
+                        </a>
+                    </div>
+
+                    <div
+                        class="mt-10 flex items-center justify-center lg:justify-start gap-4 text-sm text-gray-500 font-medium">
+                        <div class="flex -space-x-2">
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-300 border-2 border-white flex justify-center items-center overflow-hidden">
+                                <img src="https://i.pravatar.cc/100?img=1" alt="Paciente"></div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-300 border-2 border-white flex justify-center items-center overflow-hidden">
+                                <img src="https://i.pravatar.cc/100?img=5" alt="Paciente"></div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-300 border-2 border-white flex justify-center items-center overflow-hidden">
+                                <img src="https://i.pravatar.cc/100?img=9" alt="Paciente"></div>
+                        </div>
+                        <p>Mais de <span class="text-primary-600 font-bold">1.000+</span> sorrisos transformados</p>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2 relative" data-aos="fade-left" data-aos-duration="1200">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-tr from-primary-100 to-transparent rounded-[3rem] transform rotate-3 scale-105 z-0">
+                    </div>
+                    <img src="assets/img/hero.png" alt="Consultório Odontológico Moderno"
+                        class="relative z-10 w-full h-auto rounded-[3rem] shadow-2xl object-cover aspect-[4/3] border-4 border-white">
+
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl z-20 flex items-center gap-4 animate-bounce"
+                        style="animation-duration: 3s;">
+                        <div
+                            class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-500 text-xl">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div>
+                            <div class="font-bold text-secondary-900">Avaliação 5.0</div>
+                            <div class="text-xs text-gray-500">No Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none z-10">
+            <svg class="relative block w-full h-[50px] md:h-[100px]" data-name="Layer 1"
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118,137.66,130,208.5,116.5,247.93,108.93,286.4,81.72,321.39,56.44Z"
+                    fill="#f9fafb"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-20 bg-gray-50 relative">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-5/12 relative" data-aos="fade-up">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-primary-100 rounded-tl-3xl z-0"></div>
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-secondary-800 rounded-br-3xl z-0"></div>
+
+                    <img src="assets/img/camila.png" alt="Dra. Camila Silva"
+                        class="relative z-10 w-full h-auto rounded-3xl shadow-xl border-8 border-white object-cover aspect-[3/4]">
+                </div>
+
+                <div class="w-full lg:w-7/12" data-aos="fade-up" data-aos-delay="200">
+                    <span class="text-primary-600 font-bold tracking-wider uppercase text-sm mb-2 block">Conheça a
+                        Especialista</span>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-secondary-900 mb-6">Dra. Camila Silva
+                    </h2>
+
+                    <div class="prose prose-lg text-gray-600 mb-8">
+                        <p class="mb-4">
+                            Com mais de 10 anos de experiência, minha missão é proporcionar não apenas sorrisos mais
+                            bonitos, mas também saúde e qualidade de vida para meus pacientes.
+                        </p>
+                        <p>
+                            Acredito em uma odontologia humanizada, onde cada detalhe é pensado para garantir seu
+                            conforto. Utilizamos equipamentos de ponta para realizar procedimentos mais rápidos, seguros
+                            e praticamente indolores.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-10 h-10 rounded-lg bg-primary-100 text-primary-600 flex justify-center items-center shrink-0">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-secondary-900">Especialização</h4>
+                                <p class="text-sm text-gray-500">Ortodontia e Implantodontia</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-10 h-10 rounded-lg bg-primary-100 text-primary-600 flex justify-center items-center shrink-0">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-secondary-900">CRO</h4>
+                                <p class="text-sm text-gray-500">CRO-SP 123.456</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-24 bg-white relative">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-primary-600 font-bold tracking-wider uppercase text-sm mb-2 block">Nossas
+                    Especialidades</span>
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-secondary-900 mb-6">Tratamentos Completos
+                    para o seu Sorriso</h2>
+                <p class="text-gray-600 text-lg">Oferecemos uma gama completa de tratamentos odontológicos com a mais
+                    alta tecnologia para atender todas as suas necessidades.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:-translate-y-2 transition duration-300 group"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 text-2xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-secondary-900 mb-3">Clínica Geral</h3>
+                    <p class="text-gray-600 mb-4">Prevenção, limpeza, restaurações e cuidados essenciais para manter a
+                        saúde da sua boca sempre em dia.</p>
+                    <a href="https://wa.me/5511999999999"
+                        class="text-primary-600 font-medium hover:text-primary-700 inline-flex items-center gap-1 group-hover:gap-2 transition-all">Saber
+                        mais <i class="fas fa-arrow-right text-sm"></i></a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:-translate-y-2 transition duration-300 group"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 text-2xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition">
+                        <i class="fas fa-teeth-open"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-secondary-900 mb-3">Ortodontia</h3>
+                    <p class="text-gray-600 mb-4">Alinhamento perfeito dos dentes com aparelhos tradicionais, estéticos
+                        ou alinhadores invisíveis (Invisalign).</p>
+                    <a href="https://wa.me/5511999999999"
+                        class="text-primary-600 font-medium hover:text-primary-700 inline-flex items-center gap-1 group-hover:gap-2 transition-all">Saber
+                        mais <i class="fas fa-arrow-right text-sm"></i></a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:-translate-y-2 transition duration-300 group"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 text-2xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition">
+                        <i class="fas fa-grin-stars"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-secondary-900 mb-3">Clareamento</h3>
+                    <p class="text-gray-600 mb-4">Técnicas seguras e modernas para um sorriso muito mais branco,
+                        iluminado e atraente em poucas sessões.</p>
+                    <a href="https://wa.me/5511999999999"
+                        class="text-primary-600 font-medium hover:text-primary-700 inline-flex items-center gap-1 group-hover:gap-2 transition-all">Saber
+                        mais <i class="fas fa-arrow-right text-sm"></i></a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:-translate-y-2 transition duration-300 group"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div
+                        class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 text-2xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-secondary-900 mb-3">Implantes</h3>
+                    <p class="text-gray-600 mb-4">Recupere dentes perdidos com estabilidade e naturalidade.
+                        Procedimentos seguros e definitivos.</p>
+                    <a href="https://wa.me/5511999999999"
+                        class="text-primary-600 font-medium hover:text-primary-700 inline-flex items-center gap-1 group-hover:gap-2 transition-all">Saber
+                        mais <i class="fas fa-arrow-right text-sm"></i></a>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:-translate-y-2 transition duration-300 group"
+                    data-aos="fade-up" data-aos-delay="500">
+                    <div
+                        class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 text-2xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-secondary-900 mb-3">Lentes de Contato</h3>
+                    <p class="text-gray-600 mb-4">Transformação rápida e impressionante da estética dental. Harmonize
+                        formato, cor e tamanho dos dentes.</p>
+                    <a href="https://wa.me/5511999999999"
+                        class="text-primary-600 font-medium hover:text-primary-700 inline-flex items-center gap-1 group-hover:gap-2 transition-all">Saber
+                        mais <i class="fas fa-arrow-right text-sm"></i></a>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:-translate-y-2 transition duration-300 group"
+                    data-aos="fade-up" data-aos-delay="600">
+                    <div
+                        class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center text-primary-600 text-2xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-secondary-900 mb-3">Odontopediatria</h3>
+                    <p class="text-gray-600 mb-4">Cuidado lúdico e especial para crianças. Prevenção e tratamentos
+                        focados no desenvolvimento dental infantil.</p>
+                    <a href="https://wa.me/5511999999999"
+                        class="text-primary-600 font-medium hover:text-primary-700 inline-flex items-center gap-1 group-hover:gap-2 transition-all">Saber
+                        mais <i class="fas fa-arrow-right text-sm"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Imagem Banner Intermediário -->
+    <section class="py-0">
+        <div class="w-full relative h-[40vh] md:h-[60vh] flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 bg-secondary-900/50 z-10"></div>
+            <img src="assets/img/smile.png" alt="Transformação do Sorriso" class="absolute w-full h-full object-cover z-0"
+                style="object-position: center 30%;">
+            <div class="relative z-20 text-center px-4" data-aos="zoom-in">
+                <h2 class="text-3xl md:text-5xl font-bold text-white font-heading mb-6 drop-shadow-lg">Volte a sorrir
+                    com confiança</h2>
+                <a href="https://wa.me/5511999999999"
+                    class="bg-primary-600 hover:bg-primary-500 text-white px-8 py-4 rounded-full font-semibold text-lg transition shadow-xl inline-block transform hover:scale-105">
+                    Quero Agendar Minha Avaliação
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais" class="py-24 bg-primary-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="w-full lg:w-1/2" data-aos="fade-right">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-secondary-900 mb-6">Por que escolher
+                        nossa clínica?</h2>
+                    <p class="text-gray-600 text-lg mb-8">Nossa prioridade é o seu bem-estar. Criamos um ambiente onde
+                        você se sente acolhido e seguro durante todo o tratamento.</p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-white shadow-md text-primary-600 flex justify-center items-center shrink-0 text-xl">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-secondary-900 mb-1">Atendimento Humanizado</h4>
+                                <p class="text-gray-600">Ouvimos suas queixas com atenção e explicamos cada etapa do
+                                    tratamento para que você se sinta seguro.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-white shadow-md text-primary-600 flex justify-center items-center shrink-0 text-xl">
+                                <i class="fas fa-laptop-medical"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-secondary-900 mb-1">Tecnologia de Ponta</h4>
+                                <p class="text-gray-600">Equipamentos modernos que garantem diagnósticos mais precisos e
+                                    tratamentos mais rápidos e confortáveis.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 rounded-full bg-white shadow-md text-primary-600 flex justify-center items-center shrink-0 text-xl">
+                                <i class="fas fa-couch"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl text-secondary-900 mb-1">Ambiente Acolhedor</h4>
+                                <p class="text-gray-600">Clínica desenhada para reduzir a ansiedade, com aromas suaves,
+                                    música relaxante e cadeira massageadora.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 relative" data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-3xl shadow-xl border border-gray-100">
+                        <h3 class="font-heading text-2xl font-bold text-secondary-900 mb-6 text-center">Tire suas
+                            dúvidas agora mesmo</h3>
+                        <p class="text-center text-gray-600 mb-8">Nossa equipe está pronta para responder suas perguntas
+                            pelo WhatsApp de forma rápida e cordial.</p>
+
+                        <div class="bg-gray-50 rounded-2xl p-4 mb-6">
+                            <div class="flex items-end gap-3 mb-4">
+                                <div
+                                    class="bg-white rounded-2xl rounded-bl-none p-3 shadow-sm border border-gray-100 text-sm text-gray-700">
+                                    Olá! Gostaria de saber como funciona o clareamento a laser.
+                                </div>
+                            </div>
+                            <div class="flex items-end gap-3 justify-end">
+                                <div
+                                    class="bg-primary-100 rounded-2xl rounded-br-none p-3 shadow-sm text-sm text-secondary-900">
+                                    Olá! Tudo bem? O clareamento a laser é rápido e seguro. Em 1 ou 2 sessões você já
+                                    tem um resultado incrível! Vamos agendar uma avaliação? 😊
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/5511999999999"
+                            class="w-full bg-green-500 hover:bg-green-600 text-white py-4 rounded-xl font-bold text-lg transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-2xl"></i> Chamar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <div
+                            class="w-10 h-10 rounded-full bg-white text-primary-600 flex items-center justify-center text-xl">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-heading font-bold text-xl leading-none">Dra. Camila Silva</h2>
+                            <span class="text-xs text-primary-400 uppercase tracking-wider">Odontologia</span>
+                        </div>
+                    </a>
+                    <p class="text-gray-400 mb-6">Transformando sorrisos com excelência, tecnologia e atendimento
+                        humanizado.</p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-secondary-800 flex items-center justify-center hover:bg-primary-600 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-secondary-800 flex items-center justify-center hover:bg-primary-600 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-heading font-bold text-lg mb-6">Links Rápidos</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#sobre" class="text-gray-400 hover:text-white transition">Sobre a Doutora</a></li>
+                        <li><a href="#servicos" class="text-gray-400 hover:text-white transition">Especialidades</a>
+                        </li>
+                        <li><a href="#diferenciais" class="text-gray-400 hover:text-white transition">Diferenciais</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-heading font-bold text-lg mb-6">Horário de Atendimento</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between border-b border-secondary-800 pb-2">
+                            <span>Segunda a Sexta</span>
+                            <span>08:00 - 18:00</span>
+                        </li>
+                        <li class="flex justify-between border-b border-secondary-800 pb-2 pt-2">
+                            <span>Sábado</span>
+                            <span>08:00 - 12:00</span>
+                        </li>
+                        <li class="flex justify-between pt-2">
+                            <span>Domingo e Feriados</span>
+                            <span class="text-primary-400">Fechado</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-heading font-bold text-lg mb-6">Contato e Endereço</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-primary-500"></i>
+                            <span>Av. Paulista, 1000 - Bela Vista<br>São Paulo - SP, 01310-100</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-primary-500"></i>
+                            <span>(11) 3333-4444</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fab fa-whatsapp text-green-500"></i>
+                            <span>(11) 99999-9999</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-secondary-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
+                <p>&copy; 2026 Dra. Camila Silva. Todos os direitos reservados. CRO-SP 123.456</p>
+                <p>Desenvolvido com <i class="fas fa-heart text-primary-500 mx-1"></i> para gerar sorrisos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
